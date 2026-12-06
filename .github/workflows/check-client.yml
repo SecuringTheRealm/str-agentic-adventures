@@ -8,6 +8,7 @@ on:
   pull_request:
     paths:
       - 'backend/**'
+      - '.github/workflows/check-client.yml'
       - 'pyproject.toml'
       - 'uv.lock'
       - 'frontend/src/api-client/**'

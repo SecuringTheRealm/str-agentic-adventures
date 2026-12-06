@@ -30,6 +30,7 @@ jobs:
           frontend:
             - 'frontend/**'
           e2e-relevant:
+            - '.github/workflows/e2e-tests.yml'
             - 'frontend/**'
             - 'backend/**'
 

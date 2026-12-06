@@ -33,8 +33,10 @@ jobs:
             - 'backend/**'
             - 'pyproject.toml'
             - 'uv.lock'
+            - '.github/workflows/codeql.yml'
           javascript:
             - 'frontend/**'
+            - '.github/workflows/codeql.yml'
 
   analyze-python:
     name: Analyse Python

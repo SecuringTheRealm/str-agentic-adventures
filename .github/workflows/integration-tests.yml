@@ -35,9 +35,11 @@ jobs:
             - 'backend/**'
             - 'pyproject.toml'
             - 'uv.lock'
+            - '.github/workflows/integration-tests.yml'
           integration:
             - 'frontend/**'
             - 'backend/**'
+            - '.github/workflows/integration-tests.yml'
 
   backend-integration-tests:
     runs-on: ubuntu-latest

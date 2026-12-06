@@ -31,10 +31,12 @@ jobs:
         filters: |
           frontend:
             - 'frontend/**'
+            - '.github/workflows/unit-tests.yml'
           backend:
             - 'backend/**'
             - 'pyproject.toml'
             - 'uv.lock'
+            - '.github/workflows/unit-tests.yml'
 
   frontend-unit-tests:
     runs-on: ubuntu-latest
